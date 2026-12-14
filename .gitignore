@@ -211,6 +211,10 @@ tempCodeRunnerFile.py
 # Ruff stuff:
 .ruff_cache/
 
+# Node / Vite
+node_modules/
+dist/
+
 # PyPI configuration file
 .pypirc
 
